@@ -1,9 +1,9 @@
 # Konfiguracja strony GitHub Pages. Menu (nav) dopisuje tools/build_site.py.
 site_name: Fizyka — od matury rozszerzonej do pierwszego roku politechniki
-site_url: https://kanthakdominik.github.io/bazy-wiedzy/fizyka/
+site_url: https://bazy-wiedzy.github.io/fizyka/
 site_description: Otwarta ścieżka nauki fizyki po polsku — matura rozszerzona i pierwszy rok studiów
-repo_url: https://github.com/kanthakdominik/Fizyka
-repo_name: kanthakdominik/Fizyka
+repo_url: https://github.com/bazy-wiedzy/Fizyka
+repo_name: bazy-wiedzy/Fizyka
 edit_uri: ""
 docs_dir: src
 site_dir: public

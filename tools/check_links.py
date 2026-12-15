@@ -27,7 +27,7 @@ os.chdir(root)
 # liczba stron w skanach wyd. 1 na serwerze AGH (Resnick_1.pdf … Resnick_5.pdf)
 AGH_STRONY = {1: 366, 2: 330, 3: 137, 4: 226, 5: 274}
 LINK = re.compile(r"\]\((<?)([^)\s>]+)>?\)")
-UA = "Mozilla/5.0 (link-check; https://github.com/kanthakdominik/Fizyka)"
+UA = "Mozilla/5.0 (link-check; https://github.com/bazy-wiedzy/Fizyka)"
 
 bledy, ostrzezenia, zewnetrzne = [], [], {}
 for plik in sorted(glob.glob("**/*.md", recursive=True)):
