@@ -43,6 +43,5 @@ jobs:
           fi
           if ! wynik=$(gh api repos/bazy-wiedzy/bazy-wiedzy.github.io/dispatches \
               -f event_type=baza-zmieniona -f "client_payload[baza]=fizyka" 2>&1); then
-            echo "::error::repository_dispatch odrzucony: $(echo "$wynik" | tr '\n' ' ')"
-            exit 1
+            echo "::warning::repository_dispatch odrzucony. Sprawdź, czy BAZY_WIEDZY_TOKEN ma dostęp do repozytorium bazy-wiedzy/bazy-wiedzy.github.io i uprawnienie Contents: write (lub zakres repo dla klasycznego PAT). Baza wiedzy przebuduje się w nocnym przebiegu albo po ręcznym uruchomieniu. Szczegóły: $(echo "$wynik" | tr '\n' ' ')"
           fi
