@@ -43,6 +43,10 @@ jobs:
           fi
           if ! wynik=$(gh api repos/bazy-wiedzy/bazy-wiedzy.github.io/dispatches \
               -f event_type=baza-zmieniona -f "client_payload[baza]=fizyka" 2>&1); then
+            if echo "$wynik" | grep -q "Resource not accessible by personal access token"; then
+              echo "::warning::BAZY_WIEDZY_TOKEN nie ma dostępu do bazy-wiedzy.github.io. Ustaw uprawnienie Contents: write dla repozytorium bazy-wiedzy/bazy-wiedzy.github.io; przebudowa nastąpi przy nocnym przebiegu albo po ręcznym uruchomieniu."
+              exit 0
+            fi
             echo "::error::repository_dispatch odrzucony: $(echo "$wynik" | tr '\n' ' ')"
             exit 1
           fi
